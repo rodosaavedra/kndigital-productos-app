@@ -1,0 +1,51 @@
+
+# =====================================
+# LARAVEL - BACKEND
+# =====================================
+
+backend-productos/.env
+backend-productos/.env.*
+!backend-productos/.env.example
+
+backend-productos/vendor/
+backend-productos/node_modules/
+backend-productos/public/build/
+backend-productos/public/hot/
+
+backend-productos/storage/*.key
+backend-productos/storage/logs/*
+backend-productos/storage/framework/cache/*
+backend-productos/storage/framework/sessions/*
+backend-productos/storage/framework/views/*
+backend-productos/bootstrap/cache/*.php
+
+# =====================================
+# VUE.JS - FRONTEND
+# =====================================
+
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+frontend/.vite/
+
+# =====================================
+# ARCHIVOS TEMPORALES
+# =====================================
+
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =====================================
+# EDITORES
+# =====================================
+
+.vscode/
+.idea/
+*.suo
+*.user
