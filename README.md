@@ -1,4 +1,4 @@
-# App de Productos — KN Digital (Frenos y Embragues Vargas)
+# App de Productos — KN Digital Pernos fortalez
 
 App para crear y editar productos desde el celular, con toma de foto,
 relacionados a categorías y proveedores, y con creación automática del
